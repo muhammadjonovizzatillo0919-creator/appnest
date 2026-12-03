@@ -84,13 +84,49 @@ body {
 */
 html:not(.dark) body {
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.86)),
+    linear-gradient(135deg, rgba(90, 58, 30, .58), rgba(139, 90, 60, .40), rgba(217, 108, 123, .24)),
     url('/rainy-window.webp');
   background-size: cover, cover;
   background-position: center, center;
   background-repeat: no-repeat, no-repeat;
   background-attachment: fixed, fixed;
+  color: #FFFFFF;
 }
+
+/* Yozuvlar — rasm ustida oq ko'rinadi (demo bilan bir xil) */
+html:not(.dark) .text-slate-900,
+html:not(.dark) .text-slate-800,
+html:not(.dark) .text-slate-700,
+html:not(.dark) .text-slate-600 { color: #FFFFFF !important; }
+
+html:not(.dark) .text-slate-500,
+html:not(.dark) .text-slate-400,
+html:not(.dark) .text-slate-300 { color: rgba(255, 255, 255, .82) !important; }
+
+/* Sirtlar — shaffof oyna kabi */
+html:not(.dark) .bg-white,
+html:not(.dark) [class*="bg-white/"],
+html:not(.dark) [class*="bg-slate-50"] {
+  background-color: rgba(60, 35, 20, .55) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Chegaralar */
+html:not(.dark) .border-slate-200,
+html:not(.dark) .border-slate-100,
+html:not(.dark) .border-slate-300 { border-color: rgba(255, 255, 255, .22) !important; }
+
+/* Kiritish maydonlari */
+html:not(.dark) input,
+html:not(.dark) textarea,
+html:not(.dark) select {
+  background-color: rgba(60, 35, 20, .5) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(255, 255, 255, .25) !important;
+}
+html:not(.dark) input::placeholder,
+html:not(.dark) textarea::placeholder { color: rgba(255, 255, 255, .6) !important; }
 
 
 /*
