@@ -78,6 +78,22 @@ body {
 }
 
 /*
+  Oq (light) rejim — yomg'irli oyna foni.
+  Ustidan oq shaffof qatlam: yomg'ir ko'rinadi, lekin mavjud matnlar
+  (text-slate-900 va h.k.) o'qilishda qoladi. Qora rejim o'zgarishsiz.
+*/
+html:not(.dark) body {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.86)),
+    url('/rainy-window.webp');
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  background-attachment: fixed, fixed;
+}
+
+
+/*
   Animatsiyalar.
   (tailwindcss-animate paketi o'rniga — qo'shimcha bog'liqliksiz, ichki)
 */
