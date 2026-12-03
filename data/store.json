@@ -75,7 +75,17 @@
       "accent_color": "appnest"
     }
   ],
-  "clients": [],
+  "clients": [
+    {
+      "id": 1,
+      "name": "Izzatillo",
+      "email": "muhammadjonovizzatillo0919@gmail.com",
+      "status": "Faol",
+      "note": null,
+      "created_at": "2026-12-03T10:47:05.818Z",
+      "updated_at": "2026-12-03T10:47:05.818Z"
+    }
+  ],
   "projects": [
     {
       "id": "3be37e71-c1ac-4ab8-bca2-c4b26bf23629",
