@@ -240,6 +240,16 @@
       "status": "error",
       "error": "AI ishlamadi (Expected ',' or ']' after array element in JSON at position 1447 (line 1 column 1448)) — shablon asosida spec yaratildi.",
       "created_at": "2026-11-26T07:18:03.779Z"
+    },
+    {
+      "id": 7,
+      "project_id": "7c5fc553-5303-4414-ae9c-53942732c58c",
+      "attempt_no": 3,
+      "model": "gemini-3.5-flash",
+      "duration_ms": 264,
+      "status": "error",
+      "error": "AI ishlamadi ({\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}) — shablon asosida spec yaratildi.",
+      "created_at": "2026-12-03T10:59:13.914Z"
     }
   ],
   "appSettings": {
